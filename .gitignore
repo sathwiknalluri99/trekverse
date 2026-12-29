@@ -1,0 +1,12 @@
+.metadata/
+**/target/
+**/node_modules/
+**/dist/
+**/.settings/
+**/.classpath
+**/.project
+.env
+.env.*
+!.env.example
+*.log
+**/uploads/

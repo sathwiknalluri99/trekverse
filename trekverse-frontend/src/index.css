@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #101b38, #172c52, #243f68);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+}
+
+.brand-section {
+  color: white;
+  margin-bottom: 28px;
+}
+
+.brand-icon {
+  width: 58px;
+  height: 58px;
+  background: #ffffff;
+  color: #18345e;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 auto 12px;
+}
+
+.brand-section h1 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand-section p {
+  font-size: 13px;
+  color: #c7d4e9;
+  margin-top: 6px;
+}
+
+.login-card {
+  background: white;
+  padding: 36px;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+}
+
+.login-card h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #172b4d;
+  text-align: center;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #78869c;
+  font-size: 14px;
+  margin: 9px 0 28px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #344563;
+  font-size: 14px;
+}
+
+.form-control,
+.form-select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #dce3ed;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3267c8;
+  box-shadow: 0 0 0 3px rgba(50, 103, 200, 0.12);
+}
+
+.login-button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2459ad;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.login-button:hover {
+  background: #174487;
+}
+
+.login-footer {
+  text-align: center;
+  color: #8491a5;
+  font-size: 12px;
+  margin-top: 24px;
+}
+
+.page-footer {
+  color: #c7d4e9;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 25px 20px;
+  }
+}
